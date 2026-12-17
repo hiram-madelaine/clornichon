@@ -106,11 +106,11 @@
     (if (= ns-count k)
       glues
       (let [by-ns    (into {}
-                           (map (fn [^clojure.lang.Namespace ns]
+                           (map (fn [ns]
                                   ;; intern and ns-unmap both make a new mappings
                                   ;; map: a namespace that changed without a
                                   ;; defglue is read again
-                                  (let [mappings (.getMappings ns)
+                                  (let [mappings (ns-map ns)
                                         cached   (get by-ns ns)]
                                     [ns (if (identical? mappings (:mappings cached))
                                           cached
