@@ -341,9 +341,9 @@ For the maintainers of the library. `release.sh` tags, builds, publishes to Cloj
 
 ### Commit the "Prepare"
 
-The pom points to the tag, and cljdoc builds its documentation from it: the docs have to be ready in the commit the tag lands on. In one commit, `Prepare 0.2.1`:
+The pom points to the tag, and cljdoc builds its documentation from it: the docs have to be ready in the commit the tag lands on. In one commit, `Prepare 0.2.2`:
 
-- date the `[Unreleased]` section of `CHANGELOG.md` as the version to come, `# [0.2.1] - 2026-09-28`;
+- date the `[Unreleased]` section of `CHANGELOG.md` as the version to come, `# [0.2.2] - 2026-12-17`;
 - install that version in `README.md` and in `doc/getting-started.md`.
 
 ### Dry run
@@ -352,17 +352,17 @@ Without the Clojars credentials, the script checks that and stops before it tags
 
 ```bash
 ./release.sh patch
-# Docs are ready for 0.2.1
+# Docs are ready for 0.2.2
 # ... CLOJARS_USERNAME is not set
 ```
 
 It says what is missing, and refuses a working tree with uncommitted changes:
 
 ```
-CHANGELOG.md has no dated section for 0.2.1
-README.md does not install 0.2.1
-doc/getting-started.md does not install 0.2.1
-Nothing tagged: commit the "Prepare 0.2.1" first.
+CHANGELOG.md has no dated section for 0.2.2
+README.md does not install 0.2.2
+doc/getting-started.md does not install 0.2.2
+Nothing tagged: commit the "Prepare 0.2.2" first.
 ```
 
 ### Release
