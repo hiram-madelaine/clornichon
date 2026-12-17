@@ -3,6 +3,6 @@
 
 (def module-name "clornichon")
 (def path ".")
-(def version "0.2.1")
-(def tag "v0.2.1")
-(def generated-at "2026-09-28T17:56:46Z")
+(def version "0.2.2")
+(def tag "v0.2.2")
+(def generated-at "2026-12-17T21:00:35Z")
